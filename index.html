@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="main.css">
+    <title>Monkey Song</title>
+</head>
+
+<body>
+    <!-- 축음기 같은 상단 이미지 -->
+    <div class="top-img">
+        <img class="top-img-src" src="assets/topimgsrc.png" />
+        <img class="top-img-lp" src="assets/lp.png" />
+    </div>
+
+    <div style="padding-top: 20px;"></div>
+
+    <!-- 여자 몽키송 -->
+    <div class="monkey-song-wrapper">
+        <audio 
+            class="monkey-song monkey-song-female"
+            src="assets/femalesong.mp3"
+            controls
+        ></audio>
+    </div>
+
+    <!-- 남자 몽키송 -->
+    <div class="monkey-song-wrapper">
+        <audio 
+            class="monkey-song monkey-song-male"
+            src="assets/malesong.mp3"
+            controls
+        ></audio>
+    </div>
+
+    <!-- 몽키송 설명 -->
+    <div class="monkey-song-desc monkey-song-desc-female">
+        <p class="monkey-song-desc-title">track 01 안녕 몽키?</p>
+        <p class="monkey-song-desc-content">
+            요아소비를 모티브로 제작하여 경쾌한 피아노 사운드와 빠른 템포로 제작된 곡이다.
+            여행을 앞둔 설렘과 불안을 밝은 에너지로 풀어내며,
+            마음이 편해지는 여행의 시작을 표현하고자 했다.
+    
+        </p>
+    </div>
+    <div class="monkey-song-desc monkey-song-desc-male">
+        <p class="monkey-song-desc-title">track 02 내 맘대로, OK</p>
+        <p class="monkey-song-desc-content">
+            이무진 특유의 담백한 보컬 감성에 힙합 스타일의 그루비한 리듬을 결합해 제작된 곡이다.
+어쿠스틱 기타와 베이스가 만드는 여유로운 흐름 위로, 계획보다 순간의 감각을 믿고 걷는 여행의 태도를 담았다.
+길을 잃어도 괜찮은 순간 속에서, 마음이 먼저 움직이는 여행의 즐거움을 전한다.
+    
+        </p>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
